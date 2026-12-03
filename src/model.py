@@ -3,9 +3,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parent
-PROJECT_DIR = BASE_DIR.parent.parent
-MODEL_PATH = PROJECT_DIR / "crop_yield_prediction" / "models" / "crop_yield_model.pkl"
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODEL_PATH = BASE_DIR / "models" / "crop_yield_model.pkl"
 
 model = joblib.load(MODEL_PATH)
 
